@@ -193,6 +193,6 @@ This project is intended for educational and demonstration purposes only. Its pr
 - GitHub: [rushigaikwad2664](https://github.com/rushigaikwad2664)
 - LinkedIn: [Rushikesh Gaikwad](https://www.linkedin.com/in/rushikesh-gaikwad-3a6925245)
 
----
+----
 
 ⭐ If you find this project useful, consider giving the repository a star!
